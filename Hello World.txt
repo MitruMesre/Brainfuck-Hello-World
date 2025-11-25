@@ -1,0 +1,53 @@
++++++ +++                       Set Cell #0 to 8
+[
+    >   +++++ ++++              Set Cell #1 to 8*9  = 72
+    >   +++++ +++++ +++         Set Cell #2 to 8*13 = 104
+    >   +++++ +++++ +++         Set Cell #3 to 8*13 = 104
+    >   +++++ +++++ ++++        Set Cell #4 to 8*14 = 112
+    >   +++++                   Set Cell #5 to 8*5  = 40
+    >   ++++                    Set Cell #6 to 8*4  = 32
+    >   +++++ +++++ +++++       Set Cell #7 to 8*15 = 120
+    >   +++++ +++++ ++++        Set Cell #8 to 8*14 = 112
+    >   +++++ +++++ +++         Set Cell #9 to 8*13 = 104
+    >   ++++                    Set Cell #10 to 8*4 = 32
+
+    <<<<< <<<<<                 Returns pointer to Cell #0
+    -                           Decrement Counter
+]
+
+The result of this is:
+Cell No :   0   1   2   3   4   5   6   7   8   9  10
+Contents:   0  72 104 104 112  40  32 120 112 104  32
+Pointer :   ^
+
+>               Cell #1 is 72       = H
+>   ---         Sets Cell #2 to 101 = e
+>   ++++        Sets Cell #3 to 108 = l
+>   -           Sets Cell #4 to 111 = o
+>   ++++        Sets Cell #5 to 44  = COMMA
+>               Cell #6 is 32       = SPACE
+>   -           Sets Cell #7 to 119 = w
+>   ++          Sets Cell #8 to 114 = r
+>   ----        Sets Cell #9 to 100 = d
+>   +           Sets Cell #10 to 33 = !
+
+[<]             Return pointer to Cell #0
+
+Cell No :   0   1   2   3   4       5       6   7   8   9  10
+Contents:   0  72 101 108 111      44      32 119 114 100  33
+ASCII   :       H   e   l   o   COMMA   SPACE   w   r   d   !
+Pointer :   ^
+
+>       .H
+>       .e
+>       .l
+        .l
+>       .o
+>       .COMMA
+>       .SPACE
+>       .w
+<<<     .o
+>>>>    .r
+<<<<<   .l
+>>>>>>  .d
+>       .!
